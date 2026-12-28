@@ -32,7 +32,7 @@ Sources, in Ukrainian: [Wikipedia](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0
 | ![Weather station house with its stepped gable](docs/weather_house_south.jpg) | ![Weather station plot with instruments and two masts](docs/weather_plot.jpg) |
 | ![Yellow concrete fence at the edge of the apron](docs/fence_yellow.jpg) | ![Grass runway 15 with its end markers](docs/runway.jpg) |
 
-The town, the forests around the airfield, the grass and the pavement texture come from other add-ons (simHeaven, AEP Overlays, AliveGrass and others). Most of the parked aircraft are placed by the simulator or add-ons and are not part of the package.
+The ground imagery, the town, the forests around the airfield and the pavement texture come from other add-ons (XP Map Enhancement, simHeaven, AEP Overlays and others). The aircraft on the runway is not part of the package.
 
 ## In the scenery
 
