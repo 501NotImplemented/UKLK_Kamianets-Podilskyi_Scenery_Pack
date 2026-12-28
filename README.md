@@ -21,11 +21,24 @@ Do not use this scenery for real-world navigation.
 
 Sources, in Ukrainian: [Wikipedia](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%27%D1%8F%D0%BD%D0%B5%D1%86%D1%8C-%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%28%D0%B0%D0%B5%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%29), [vk-kp.info](https://web.archive.org/web/20211026115914/http://vk-kp.info/novyny-mista-ta-rehionu/21227-istoriia-kamianets-podilskoho-aeroportu-foto) (history), [k-p.net.ua](https://web.archive.org/web/20211026115915/https://k-p.net.ua/news_kamenec/budene_jutta/3557-v-kamyanc-zapracyuvav-aerodrom.html) (2015), [UNN](https://web.archive.org/web/20211027085006/https://www.unn.com.ua/uk/news/1566093-aerodrom-vidkrili-v-ramkakh-festivalyu-maloyi-aviatsiyi-u-kamyanets-podilskomu) (2016), [vdalo.info](https://web.archive.org/web/20211027092211/https://vdalo.info/u-kam-yantsi-rozpochavsya-festival-maloyi-aviatsiyi/) (2017). They describe the airfield as it was before 2022.
 
+## Screenshots
+
+![Airfield from the air: stands, apron, hangars and the administration building with the tower](docs/overview.jpg)
+
+| | |
+|---|---|
+| ![Yellow administration building with the control tower on its roof](docs/tower.jpg) | ![Street side of the administration building with white pilasters](docs/admin.jpg) |
+| ![Grey metal hangar on the apron](docs/hangar.jpg) | ![Long older hangar with the grey one built onto it](docs/hangars_side.jpg) |
+| ![Weather station house with its stepped gable](docs/weather_house_south.jpg) | ![Weather station plot with instruments and two masts](docs/weather_plot.jpg) |
+| ![Yellow concrete fence at the edge of the apron](docs/fence_yellow.jpg) | ![Grass runway 15 with its end markers](docs/runway.jpg) |
+
+The town, the forests around the airfield, the grass and the pavement texture come from other add-ons (simHeaven, AEP Overlays, AliveGrass and others). Most of the parked aircraft are placed by the simulator or add-ons and are not part of the package.
+
 ## In the scenery
 
 - **Control tower** with its chequered balcony and see-through cab
 - **Administration building** with white pilasters and entrance canopies
-- **Two hangars**: the older one with dark red doors and the grey metal one
+- **Two hangars**: the long green-roofed one and the grey metal one built onto its north end, which hides the older doors
 - **Weather station**: the house with its stepped gables and cross-shaped roof, and the instrument plot with two masts
 - White and yellow concrete panel fences, runway edge and end markers, trees, mown and worn grass
 - Concrete taxiway and apron, gravel stands, dirt taxiway on the west side
