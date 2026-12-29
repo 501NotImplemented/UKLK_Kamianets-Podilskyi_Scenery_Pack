@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{5ded05fd-263c-5cb2-9528-395362d37d1a}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgk_oldhangar_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

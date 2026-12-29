@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{2e2fa986-3a23-5ef9-93a5-5bb095007947}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgk_ua_airfields_weather_station_rain_gauge_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>

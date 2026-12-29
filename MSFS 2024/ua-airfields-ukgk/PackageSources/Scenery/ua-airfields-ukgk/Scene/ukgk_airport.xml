@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FSData version="9.0">
+	<Airport ident="UKKQ" name="Kamianets-Podilskyi" lat="48.69533526" lon="26.60976547" alt="216.53M" closed="TRUE">
+		<DeleteAirport deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllAprons="TRUE" deleteAllApronLights="TRUE" deleteAllTaxiways="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="TRUE" deleteAllControlTowers="TRUE" deleteAllPaintedElements="TRUE" deleteAllTaxiwaySigns="TRUE" deleteAllJetways="TRUE" deleteAllBlastFences="TRUE" deleteAllBoundaryFences="TRUE" deleteAllLightSupports="TRUE" deleteAllVectorPlacement="TRUE" deleteAllProjectedMeshes="TRUE" deleteAllApproaches="TRUE" deleteAllDepartures="TRUE" deleteAllArrivals="TRUE" deleteAllILSs="TRUE" deleteAllTerminalWaypoints="TRUE" deleteAllTerminalNDBs="TRUE"/>
+	</Airport>
+	<Airport ident="UKGK" name="Kamianets-Podilskyi" country="UKR" state="Khmelnytskyi Oblast" city="Kamianets-Podilskyi" lat="48.69533526" lon="26.60976547" alt="216.53M">
+		<DeleteAirport deleteAllRunways="TRUE" deleteAllStarts="TRUE" deleteAllAprons="TRUE" deleteAllApronLights="TRUE" deleteAllTaxiways="TRUE" deleteAllFrequencies="TRUE" deleteAllHelipads="TRUE" deleteAllControlTowers="TRUE" deleteAllPaintedElements="TRUE" deleteAllTaxiwaySigns="TRUE" deleteAllJetways="TRUE" deleteAllBlastFences="TRUE" deleteAllBoundaryFences="TRUE" deleteAllLightSupports="TRUE" deleteAllVectorPlacement="TRUE" deleteAllProjectedMeshes="TRUE"/>
+		<Tower lat="48.69295745" lon="26.60709041" alt="229.94M"><SceneryObject lat="48.6929573556" lon="26.6070901341" alt="0.000" pitch="0.0" bank="0.0" heading="2.0984" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="VERY_SPARSE"><LibraryObject name="{75112ac4-20ea-5ee4-8a21-324d520bb1b1}" scale="1.000000"/></SceneryObject></Tower>
+		<Com frequency="131.250" type="TOWER" name="Mechanic"/>
+		<Runway lat="48.69560069" lon="26.60957322" alt="216.53M" surface="GRASS" heading="159.44" length="672.37M" width="20.00M" number="15" primaryDesignator="NONE" secondaryDesignator="NONE" excludeVegetationAround="TRUE" excludeBuildingAround="TRUE">
+			<Markings edges="FALSE" threshold="FALSE" fixedDistance="FALSE" touchdown="FALSE" dashes="FALSE" ident="FALSE" precision="FALSE" edgePavement="FALSE" singleEnd="FALSE" primaryClosed="FALSE" secondaryClosed="FALSE" primaryStol="FALSE" secondaryStol="FALSE"/>
+			<Lights edge="NONE" center="NONE"/>
+		</Runway>
+		<Aprons>
+			<Apron displayName="RD1C" surface="CONCRETE" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69325136" lon="26.60783606"/>
+				<Vertex lat="48.69325136" lon="26.60981285"/>
+				<Vertex lat="48.69331686" lon="26.60981285"/>
+				<Vertex lat="48.69331686" lon="26.60783606"/>
+			</Apron>
+			<Apron displayName="RD1G" surface="DIRT" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69324824" lon="26.60981074"/>
+				<Vertex lat="48.69329007" lon="26.61086873"/>
+				<Vertex lat="48.69336181" lon="26.61086222"/>
+				<Vertex lat="48.69331998" lon="26.60980423"/>
+			</Apron>
+			<Apron displayName="APRN" surface="CONCRETE" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69350277" lon="26.60714405"/>
+				<Vertex lat="48.69348152" lon="26.60721916"/>
+				<Vertex lat="48.69348152" lon="26.60750883"/>
+				<Vertex lat="48.69323719" lon="26.60750883"/>
+				<Vertex lat="48.69323719" lon="26.60784143"/>
+				<Vertex lat="48.69331686" lon="26.60784143"/>
+				<Vertex lat="48.69331559" lon="26.60817094"/>
+				<Vertex lat="48.69341424" lon="26.60803723"/>
+				<Vertex lat="48.69350277" lon="26.60792189"/>
+				<Vertex lat="48.69356650" lon="26.60782265"/>
+				<Vertex lat="48.69356650" lon="26.60714405"/>
+			</Apron>
+			<Apron displayName="ST1" surface="GRAVEL" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69304244" lon="26.60853880"/>
+				<Vertex lat="48.69304244" lon="26.60863536"/>
+				<Vertex lat="48.69325136" lon="26.60863536"/>
+				<Vertex lat="48.69325136" lon="26.60853880"/>
+			</Apron>
+			<Apron displayName="ST2" surface="GRAVEL" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69304244" lon="26.60878020"/>
+				<Vertex lat="48.69304244" lon="26.60886067"/>
+				<Vertex lat="48.69325136" lon="26.60886067"/>
+				<Vertex lat="48.69325136" lon="26.60878020"/>
+			</Apron>
+			<Apron displayName="ST3" surface="GRAVEL" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69304244" lon="26.60900551"/>
+				<Vertex lat="48.69304244" lon="26.60910743"/>
+				<Vertex lat="48.69325136" lon="26.60910743"/>
+				<Vertex lat="48.69325136" lon="26.60900551"/>
+			</Apron>
+			<Apron displayName="ST4" surface="GRAVEL" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69298578" lon="26.60851198"/>
+				<Vertex lat="48.69298578" lon="26.60910743"/>
+				<Vertex lat="48.69304244" lon="26.60910743"/>
+				<Vertex lat="48.69304244" lon="26.60851198"/>
+			</Apron>
+			<Apron displayName="PAD" surface="CONCRETE" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69280342" lon="26.60857367"/>
+				<Vertex lat="48.69280342" lon="26.60885530"/>
+				<Vertex lat="48.69294506" lon="26.60885530"/>
+				<Vertex lat="48.69294506" lon="26.60857367"/>
+			</Apron>
+			<Apron displayName="TW2" surface="GRASS" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69541030" lon="26.60950074"/>
+				<Vertex lat="48.69468876" lon="26.60949535"/>
+				<Vertex lat="48.69421349" lon="26.60950610"/>
+				<Vertex lat="48.69374253" lon="26.60952756"/>
+				<Vertex lat="48.69328342" lon="26.60953828"/>
+				<Vertex lat="48.69328480" lon="26.60967436"/>
+				<Vertex lat="48.69374457" lon="26.60966362"/>
+				<Vertex lat="48.69421551" lon="26.60964217"/>
+				<Vertex lat="48.69468921" lon="26.60963146"/>
+				<Vertex lat="48.69523471" lon="26.60963553"/>
+				<Vertex lat="48.69545822" lon="26.60950854"/>
+			</Apron>
+			<Apron displayName="SOIL" surface="DIRT" drawSurface="TRUE" drawDetail="TRUE">
+				<Vertex lat="48.69287247" lon="26.60808283"/>
+				<Vertex lat="48.69286893" lon="26.60817134"/>
+				<Vertex lat="48.69291142" lon="26.60817402"/>
+				<Vertex lat="48.69291496" lon="26.60808551"/>
+			</Apron>
+			<Apron displayName="floor" surface="ASPHALT" drawSurface="TRUE" drawDetail="TRUE" priority="5">
+				<Vertex lat="48.69324188" lon="26.60725249"/>
+				<Vertex lat="48.69324188" lon="26.60752574"/>
+				<Vertex lat="48.69262133" lon="26.60752574"/>
+				<Vertex lat="48.69262133" lon="26.60725249"/>
+			</Apron>
+			<Apron displayName="floor" surface="ASPHALT" drawSurface="TRUE" drawDetail="TRUE" priority="5">
+				<Vertex lat="48.69349875" lon="26.60725249"/>
+				<Vertex lat="48.69349875" lon="26.60752574"/>
+				<Vertex lat="48.69320797" lon="26.60752574"/>
+				<Vertex lat="48.69320797" lon="26.60725249"/>
+			</Apron>
+		</Aprons>
+		<TaxiwayPoint index="0" type="NORMAL" orientation="FORWARD" lat="48.69843158" lon="26.60796481"/>
+		<TaxiwayPoint index="1" type="NORMAL" orientation="FORWARD" lat="48.69276978" lon="26.61118145"/>
+		<TaxiwayPoint index="2" type="NORMAL" orientation="FORWARD" lat="48.69332594" lon="26.61086547"/>
+		<TaxiwayPoint index="3" type="NORMAL" orientation="FORWARD" lat="48.69556367" lon="26.60959416"/>
+		<TaxiwayPoint index="4" type="NORMAL" orientation="FORWARD" lat="48.69328411" lon="26.60980749"/>
+		<TaxiwayPoint index="5" type="NORMAL" orientation="FORWARD" lat="48.69328411" lon="26.60960632"/>
+		<TaxiwayPoint index="6" type="NORMAL" orientation="FORWARD" lat="48.69328411" lon="26.60847979"/>
+		<TaxiwayPoint index="7" type="NORMAL" orientation="FORWARD" lat="48.69328411" lon="26.60784143"/>
+		<TaxiwayPoint index="8" type="NORMAL" orientation="FORWARD" lat="48.69341424" lon="26.60775560"/>
+		<TaxiwayPoint index="9" type="NORMAL" orientation="FORWARD" lat="48.69540778" lon="26.60956877"/>
+		<TaxiwayPoint index="10" type="NORMAL" orientation="FORWARD" lat="48.69468898" lon="26.60956341"/>
+		<TaxiwayPoint index="11" type="NORMAL" orientation="FORWARD" lat="48.69421450" lon="26.60957413"/>
+		<TaxiwayPoint index="12" type="NORMAL" orientation="FORWARD" lat="48.69374355" lon="26.60959559"/>
+		<TaxiwayParking index="13" lat="48.69316727" lon="26.60882438" heading="0.0" radius="8.00M" type="RAMP_GA_SMALL" name="PARKING" number="1"/>
+		<TaxiwayParking index="14" lat="48.69317232" lon="26.60905403" heading="0.0" radius="8.00M" type="RAMP_GA_SMALL" name="PARKING" number="2"/>
+		<TaxiwayParking index="15" lat="48.69348506" lon="26.60762149" heading="180.0" radius="8.00M" type="RAMP_GA_SMALL" name="PARKING" number="3"/>
+		<TaxiwayParking index="16" lat="48.69341424" lon="26.60791653" heading="225.0" radius="8.00M" type="RAMP_GA_SMALL" name="PARKING" number="4"/>
+		<TaxiName index="0" name=""/>
+		<TaxiName index="1" name="AP"/>
+		<TaxiName index="2" name="RD1"/>
+		<TaxiName index="3" name="TW2"/>
+		<TaxiwayPath type="RUNWAY" number="15" designator="NONE" start="0" end="3" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE"/>
+		<TaxiwayPath type="RUNWAY" number="15" designator="NONE" start="3" end="2" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE"/>
+		<TaxiwayPath type="RUNWAY" number="15" designator="NONE" start="2" end="1" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE"/>
+		<TaxiwayPath type="TAXI" start="2" end="4" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="2"/>
+		<TaxiwayPath type="TAXI" start="4" end="5" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="2"/>
+		<TaxiwayPath type="TAXI" start="5" end="6" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="2"/>
+		<TaxiwayPath type="TAXI" start="6" end="7" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="2"/>
+		<TaxiwayPath type="TAXI" start="7" end="8" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="1"/>
+		<TaxiwayPath type="TAXI" start="3" end="9" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="3"/>
+		<TaxiwayPath type="TAXI" start="9" end="10" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="3"/>
+		<TaxiwayPath type="TAXI" start="10" end="11" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="3"/>
+		<TaxiwayPath type="TAXI" start="11" end="12" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="3"/>
+		<TaxiwayPath type="TAXI" start="12" end="5" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="3"/>
+		<TaxiwayPath type="PARKING" start="6" end="13" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="0"/>
+		<TaxiwayPath type="PARKING" start="5" end="14" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="0"/>
+		<TaxiwayPath type="PARKING" start="8" end="15" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="0"/>
+		<TaxiwayPath type="PARKING" start="8" end="16" width="10.0M" weightLimit="0" surface="ASPHALT" drawSurface="FALSE" drawDetail="FALSE" name="0"/>
+	</Airport>
+</FSData>

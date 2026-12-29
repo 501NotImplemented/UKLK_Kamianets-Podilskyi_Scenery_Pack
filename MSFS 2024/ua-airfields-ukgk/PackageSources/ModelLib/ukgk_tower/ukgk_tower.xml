@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{75112ac4-20ea-5ee4-8a21-324d520bb1b1}">
+	<LODS>
+		<LOD minSize="10" modelFile="ukgk_tower_LOD0.gltf"/>
+		<LOD minSize="4" modelFile="ukgk_tower_LOD1.gltf"/>
+		<LOD minSize="1" modelFile="ukgk_tower_LOD2.gltf"/>
+		<LOD minSize="0" modelFile="ukgk_tower_LOD3.gltf"/>
+	</LODS>
+</ModelInfo>

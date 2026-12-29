@@ -1,10 +1,10 @@
 # UKLK Kamianets-Podilskyi Scenery
 
-Kamianets-Podilskyi (Кам'янець-Подільський) airfield in the village of Kamianka, Khmelnytskyi Region, Ukraine, for **X-Plane 12**: the control tower, the administration building, two hangars and the weather station, modelled for this airfield.
+Kamianets-Podilskyi (Кам'янець-Подільський) airfield in the village of Kamianka, Khmelnytskyi Region, Ukraine, for **X-Plane 12** and **Microsoft Flight Simulator 2024**: the control tower, the administration building, two hangars and the weather station, modelled for this airfield.
 
 | | |
 |---|---|
-| Code | UKLK; `XUK001Q` in X-Plane 12 |
+| Code | UKLK; `XUK001Q` in X-Plane 12, `UKGK` in MSFS 2024 |
 | Position | 48.695 N, 26.610 E, 813 ft |
 | Runway | 15/33 grass, 672 x 20 m |
 | Stands | two on the concrete apron, two on gravel |
@@ -23,6 +23,8 @@ Sources, in Ukrainian: [Wikipedia](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0
 
 ## Screenshots
 
+**X-Plane 12**
+
 ![Airfield from the air: stands, apron, hangars and the administration building with the tower](docs/overview.jpg)
 
 | | |
@@ -33,6 +35,20 @@ Sources, in Ukrainian: [Wikipedia](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D0
 | ![Yellow concrete fence at the edge of the apron](docs/fence_yellow.jpg) | ![Grass runway 15 with its end markers](docs/runway.jpg) |
 
 The ground imagery, the town, the forests around the airfield and the pavement texture come from other add-ons (XP Map Enhancement, simHeaven, AEP Overlays and others). The aircraft on the runway is not part of the package.
+
+**Microsoft Flight Simulator 2024**
+
+![Airfield from the air: stands, apron, hangars, the administration building and the town behind them](docs/msfs_overview.jpg)
+
+| | |
+|---|---|
+| ![Yellow administration building with the control tower on its roof](docs/msfs_tower_north.jpg) | ![Street side of the administration building](docs/msfs_admin_side.jpg) |
+| ![Grey metal hangar on the apron](docs/msfs_hangar.jpg) | ![Blue UAZ-452 van beside the grey hangar](docs/msfs_van.jpg) |
+| ![Weather station house with its stepped gable](docs/msfs_weather_house_south.jpg) | ![Weather station plot with instruments and two masts](docs/msfs_weather_plot.jpg) |
+| ![Yellow Cessna 172 on the apron](docs/msfs_cessna_yellow.jpg) | ![Blue Cessna 172 on a gravel stand](docs/msfs_cessna_blue.jpg) |
+| ![Administration building and tower at dusk](docs/msfs_dusk.jpg) | |
+
+The two Cessna 172s, yellow and blue, and the UAZ van are part of the package. Other aircraft and vehicles near the apron are placed by the simulator.
 
 ## In the scenery
 
@@ -50,20 +66,43 @@ What is estimated or assumed:
 - No photograph shows the long walls and the south end of the older hangar or the north wall of the weather station. They are plain.
 - The height of the tower above the roof is estimated, and the rooms behind the windows are assumed.
 
-The static aircraft comes from the X-Plane library, so its type can differ between installations.
+In X-Plane the static aircraft come from the simulator's library, so their type can differ between installations.
 
 ## Install
 
-1. Download `UKLK_Kamianets-Podilskyi_XPlane12_<version>.zip` from the [latest release](https://github.com/501NotImplemented/UKLK_Kamianets-Podilskyi_Scenery_Pack/releases/latest).
-2. Unpack the `Kamianets-Podilskyi_Scenery_Pack` folder into `X-Plane 12/Custom Scenery`. If you have an older copy, replace it completely.
-3. Install the `fences` and `weather_station` modules of [UA_Airfields_Library](https://github.com/501NotImplemented/UA_Airfields_Library/releases/latest) 1.0.1 or newer (17 MB together), also into `Custom Scenery`. The complete library 1.0.0 works too.
-4. Restart X-Plane and search for **Kamianets-Podilskyi** or `XUK001Q`. In `scenery_packs.ini` keep the airfield above simHeaven, orthophotos and meshes.
+Download the file for your simulator from the [latest release](https://github.com/501NotImplemented/UKLK_Kamianets-Podilskyi_Scenery_Pack/releases/latest). If you have an older copy, replace the folder completely.
 
-This package is for X-Plane 12 only.
+### X-Plane 12
+
+1. Unpack the `Kamianets-Podilskyi_Scenery_Pack` folder from `UKLK_Kamianets-Podilskyi_XPlane12_<version>.zip` into `X-Plane 12/Custom Scenery`.
+2. Install the `fences` and `weather_station` modules of [UA_Airfields_Library](https://github.com/501NotImplemented/UA_Airfields_Library/releases/latest) 1.0.1 or newer (17 MB together), also into `Custom Scenery`. The complete library 1.0.0 works too.
+3. Restart X-Plane and search for **Kamianets-Podilskyi** or `XUK001Q`. In `scenery_packs.ini` keep the airfield above simHeaven, orthophotos and meshes.
+
+### MSFS 2024
+
+1. Unpack the `uaairfields-airport-ukgk` folder from `UKLK_Kamianets-Podilskyi_MSFS2024_<version>.zip` into the `Community` folder.
+2. Restart the simulator and look for **UKGK** on the map. No libraries are needed.
+
+> **MSFS uses the wrong code for this airfield.** The correct code is **UKLK**, but MSFS 2024 gives it to another airfield, Lutsk Air Base, and lists Kamianets-Podilskyi as `UKGK`. An add-on cannot rename an airfield whose code is already in the simulator, so the MSFS version keeps `UKGK`. The simulator also has a duplicate of the airfield, `UKKQ`; this package closes it.
+
+## Differences in the MSFS version
+
+The MSFS version is generated from the X-Plane one, so the layout is the same. Some parts cannot be copied as they are:
+
+| In X-Plane | In MSFS |
+|---|---|
+| Objects and fences of the standard X-Plane library | Similar objects from UA_Airfields_Library, or simple models made for this package, in the same places |
+| Static aircraft from the X-Plane library | Two Cessna 172P converted from FlightGear, one yellow and one blue |
+| Forests and bushes | MSFS vegetation of a similar kind; the exact trees differ |
+| Elevation 813 ft (from the X-Plane airport data) | 710 ft, to match the MSFS terrain; the ground under the buildings is levelled |
+| Layout aligned with Esri imagery | Moved 3.6 m east and 5.5 m north to match the Bing imagery of MSFS |
+
+Not carried over: the worn tracks in the grass. The buildings have no lights at night. Taxi routes for AI and ATC are included but have not been tested.
 
 ## Repository
 
-`X-Plane 12/Kamianets-Podilskyi_Scenery_Pack`: the ready pack with its WED project (`earth.wed.xml`).
+- `X-Plane 12/Kamianets-Podilskyi_Scenery_Pack`: the ready pack with its WED project (`earth.wed.xml`)
+- `MSFS 2024/ua-airfields-ukgk`: the project for the MSFS 2024 SDK. Build it with `fspackagetool ua-airfields-ukgk.xml`; the built package is in the release only.
 
 ## Licence
 

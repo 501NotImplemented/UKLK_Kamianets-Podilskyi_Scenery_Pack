@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{75e24f0a-c9a2-5a20-8bc5-a738634c26d5}">
+	<LODS>
+		<LOD minSize="0" modelFile="ukgk_meteohouse_LOD0.gltf"/>
+	</LODS>
+</ModelInfo>
